@@ -19,18 +19,18 @@ vSSH CLI releases are tested using the latest version of [Venafi SSH Protect](ht
 Use these to quickly jump to a relevant section:
 - Installation of vSSH CLI
     - [Installing or updating to the latest version](Installing-or-updating-to-the-latest-version)
-    - [Adding vSSH CLI to your OS path](Adding_the_vSSH_CLI_to_your_path.md)
+    - [Adding vSSH CLI to your OS path](Adding-the-vSSH-CLI-to-your-path)
 - Initial configuration
-    - [Prerequisites to use vSSH CLI with Venafi SSH Protect](Prerequisites_to_use_vSSH_CLI_with_Venafi_SSH_Protect.md)
-    - [Working with configuration profiles](Working_with_configuration_profiles.md)
+    - [Prerequisites to use vSSH CLI with Venafi SSH Protect](Prerequisites-to-use-vSSH-CLI-with-Venafi-SSH-Protect)
+    - [Working with configuration profiles](Working-with-configuration-profiles)
 - Using the vSSH CLI
-    - [Command line options](Command_line_options.md)
-    - [Understanding the return codes from the vSSH CLI](Understanding_return_codes_from_the_vSSH_CLI)
-    - [Command reference](Command_reference.md)
+    - [Command line options](Command-line-options)
+    - [Understanding the return codes from the vSSH CLI](Understanding-return-codes-from-the-vSSH-CLI)
+    - [Command reference](Command-reference)
  - Tutorials of using vSSH CLI with Venafi SSH Protect
-    - [Interactive logins to remote hosts using the `login` command](Enrolling_SSH_certificates_for_interactive_logins_to_remote_hosts.md)
-    - [Enrolling SSH certificates for applications or hosts using the `certificate enroll` command](Enrolling_an_SSH_certificate_for_an_application_or_host)
-    - [Renewing SSH certificates using the `certificate renew` command](Renewing_an_SSH_certificate.md)
+    - [Interactive logins to remote hosts using the `login` command](Enrolling-SSH-certificates-for-interactive-logins-to-remote-hosts)
+    - [Enrolling SSH certificates for applications or hosts using the `certificate enroll` command](Enrolling-an-SSH-certificate-for-an-application-or-host)
+    - [Renewing SSH certificates using the `certificate renew` command](Renewing-an-SSH-certificate)
 
 ## Short usage examples
 This examples apply to the latest version of vSSH CLI, which you can [download here](../releases/latest).

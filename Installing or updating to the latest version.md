@@ -112,7 +112,7 @@ $ vssh update
   ? New version 1.0.2022 is available. Do you want to update (from 1.0.2021)? Yes
   Successfully updated to version 1.0.2022
 ```
-If the `vssh` command cannot be found, you may need to restart your terminal or follow the instructions in [Adding vSSH CLI to your OS path](Adding_the_vSSH_CLI_to_your_path.md).
+If the `vssh` command cannot be found, you may need to restart your terminal or follow the instructions in [Adding vSSH CLI to your OS path](Adding-the-vSSH-CLI-to-your-path).
 
 # Next steps
-After completing the steps in [Prerequisites to use vSSH CLI with Venafi SSH Protect](Prerequisites_to_use_vSSH_CLI_with_Venafi_SSH_Protect.md) and installing the vSSH CLI, you should perform a [quick setup](Working_with_configuration_profiles.md#quick-configuration) to configure the vSSH CLI.
+After completing the steps in [Prerequisites to use vSSH CLI with Venafi SSH Protect](Prerequisites-to-use-vSSH-CLI-with-Venafi-SSH-Protect) and installing the vSSH CLI, you should perform a [quick setup](Working-with-configuration-profiles#quick-configuration) to configure the vSSH CLI.

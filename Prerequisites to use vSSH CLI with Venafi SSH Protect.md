@@ -19,5 +19,5 @@ Got questions or want to discuss something with our team? **[Join us on Slack](h
         - Allow API clients to receive issued certificates in response to their enrollment requests
 
 # Next steps
-- [Working with configuration profiles](Working_with_configuration_profiles.md)
-- [Installing or updating to the latest version](Installing_or_updating_to_the_latest_version.md)
+- [Working with configuration profiles](Working-with-configuration-profiles)
+- [Installing or updating to the latest version](Installing-or-updating-to-the-latest-version)

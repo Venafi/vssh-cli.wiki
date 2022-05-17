@@ -10,7 +10,7 @@ Got questions or want to discuss something with our team? **[Join us on Slack](h
 
 # Installing or updating the latest version of the vSSH CLI
 
-This topic describes how to install or update the latest release of the vSSH CLI on supported operating systems. For information on the latest releases of vSSH CLI, see the [vSSH CLI releases](../../../releases/latest).
+This topic describes how to install or update the latest release of the vSSH CLI on supported operating systems. For information on the latest releases of vSSH CLI, see the [vSSH CLI releases](../releases/latest).
 
 ## Install the vSSH CLI
 <details>
@@ -33,7 +33,7 @@ unzip vssh.zip
 ```bash
 $ curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_linux_amd64.zip" -o "vssh.zip"
 ```
-- Downloading from the URL – To download the vSSH CLI archive with your browser, go to [vSSH CLI releases](../../../releases/latest).
+- Downloading from the URL – To download the vSSH CLI archive with your browser, go to [vSSH CLI releases](../releases/latest).
 2. Unzip the archive. If your Linux distribution doesn't have a built-in unzip command, use an equivalent to unzip it. The following command unzips the package and creates a file named `vssh` under the current directory.
 ```bash
 $ unzip vssh.zip
@@ -66,7 +66,7 @@ unzip vssh.zip
 ```bash
 $ curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_darwin_amd64.zip" -o "vssh.zip"
 ```
-- Downloading from the URL – To download the vSSH CLI archive with your browser, go to [vSSH CLI releases](../../../releases/latest).
+- Downloading from the URL – To download the vSSH CLI archive with your browser, go to [vSSH CLI releases](../releases/latest).
 2. Unzip the archive. The following example command unzips the package and creates a file named `vssh` under the current directory.
 ```bash
 $ unzip vssh.zip
@@ -89,7 +89,7 @@ Build Time: 2022.065000
 ### Install the vSSH CLI
 Follow these steps to install the vSSH CLI on Windows.
 
-1. Go to [vSSH CLI releases](../../../releases/latest) to download the vSSH CLI utility for your version of Windows.
+1. Go to [vSSH CLI releases](../releases/latest) to download the vSSH CLI utility for your version of Windows.
 2. Unzip the archive. If your macOS doesn't have a built-in unzip command, use an equivalent to unzip it. The following example command unzips the package and creates a file named `vssh` under the current directory.
 ```bash
 $ unzip vssh.zip

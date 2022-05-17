@@ -13,7 +13,7 @@ vSSH CLI is a command line utility designed to simplify generation and enrollmen
 
 ## Compatibility
 vSSH CLI releases are tested using the latest version of [Venafi SSH Protect](https://www.venafi.com/platform/ssh-protect).  General functionality of the
-[latest vSSH CLI release](../../releases/latest) should be compatible with Venafi SSH Protect 21.4 or higher.
+[latest vSSH CLI release](../releases/latest) should be compatible with Venafi SSH Protect 21.4 or higher.
 
 ## Links
 Use these to quickly jump to a relevant section:

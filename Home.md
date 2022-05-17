@@ -18,7 +18,7 @@ vSSH CLI releases are tested using the latest version of [Venafi SSH Protect](ht
 ## Links
 Use these to quickly jump to a relevant section:
 - Installation of vSSH CLI
-    - [Installing or updating to the latest version](Installing_or_updating_to_the_latest_version.md)
+    - [Installing or updating to the latest version](Installing or updating to the latest version)
     - [Adding vSSH CLI to your OS path](Adding_the_vSSH_CLI_to_your_path.md)
 - Initial configuration
     - [Prerequisites to use vSSH CLI with Venafi SSH Protect](Prerequisites_to_use_vSSH_CLI_with_Venafi_SSH_Protect.md)

@@ -41,9 +41,8 @@ $ unzip vssh.zip
 3. Confirm the installation with the following command.
 ```bash
 $ ./vssh version
-  Venafi SSH CLI Utility                 
-  Version: 1.0.2022                     
-  Build Time: 2022.065000
+  Venafi SSH CLI Utility v1.0.2022 
+  Build Time: 18 May 22 11:13 UTC
 ```
 </details>
 
@@ -74,9 +73,8 @@ $ unzip vssh.zip
 3. Confirm the installation with the following command.
 ```bash
 $ ./vssh version
-Venafi SSH CLI Utility                 
-Version: 1.0.2022                     
-Build Time: 2022.065000
+  Venafi SSH CLI Utility v1.0.2022 
+  Build Time: 18 May 22 11:13 UTC
 ```
 </details>
 
@@ -90,16 +88,15 @@ Build Time: 2022.065000
 Follow these steps to install the vSSH CLI on Windows.
 
 1. Go to [vSSH CLI releases](../releases/latest) to download the vSSH CLI utility for your version of Windows.
-2. Unzip the archive. If your macOS doesn't have a built-in unzip command, use an equivalent to unzip it. The following example command unzips the package and creates a file named `vssh` under the current directory.
-```bash
-$ unzip vssh.zip
+2. Unzip the archive. The following PowerShell command unzips the package and creates a file named `vssh` under the current directory.
+```PowerShell
+PS C:\> Expand-Archive vssh.zip -DestinationPath .
 ```
 3. Confirm the installation with the following command.
-```bash
-$ .\vssh.exe version
-  Venafi SSH CLI Utility                 
-  Version: 1.0.2022                     
-  Build Time: 2022.065000
+```PowerShell
+PS C:\> .\vssh.exe version
+  Venafi SSH CLI Utility v1.0.2022 
+  Build Time: 18 May 22 11:13 UTC
 ```
 </details>
 

@@ -24,6 +24,7 @@ Use these to quickly jump to a relevant section:
     - [Prerequisites to use vSSH CLI with Venafi SSH Protect](Prerequisites-to-use-vSSH-CLI-with-Venafi-SSH-Protect)
     - [Working with configuration profiles](Working-with-configuration-profiles)
     - [Start OpenSSH authentication agent](OpenSSH-authentication-agent)
+    - [Configure OpenSSH server on your hosts to allow client authentication](Configure-OpenSSH-server-for-client-authentication)
 - Using the vSSH CLI
     - [Command line options](Command-line-options)
     - [Command reference](Command-reference)

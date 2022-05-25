@@ -18,17 +18,17 @@ The following parameters apply to the `login`, `certificate enroll`, `certificat
 | `-p`, `--profile`   | Use to specify the name of the configuration profile to use. Configuration profiles can contain connection information. You can use the command `vssh profile list` to list all available profiles.|
 | `-u`, `--url`       | URL of the Venafi SSH Protect API service.<br/>Example: `--url https://tpp.venafi.example.com ` |
 | `--no-prompt`       | Use to disable user prompts. If you disable the prompts and you enter incorrect information, an error is displayed.  This option is useful with scripting. |
-| `--user`            | Use to specify username required to authenticate to Venafi SSH Protect. If not specified, the current user name is used |
+| `--user`            | Use to specify username required to authenticate to Venafi SSH Protect. If not specified, the current username is used |
 | `--client-id`       | Use to specify Client ID to be used for authentication to Venafi SSH Protect. Default is `vssh-cli`. |
 | `--scope`           | Use to specify the scope which will be used when requesting a token from Venafi SSH Protect. Default is `ssh:manage` |
 | `-t`, `--token`     | Use to specify an authorization token to be used instead of username and password for authentication to Venafi SSH Protect. This option is useful with scripting. |
 | `-a`, `--auth`        |  Use to specify method to be used for authentication to Venafi SSH Protect. You can specify 'auto', 'userpass, or 'browser'. |
 | `--ca-cert`    | Use to specify a file with PEM formatted certificates to be used as trust anchors when communicating with Venafi SSH Protect. If not specified, the system CA certificates are used.<br/>Example: `--ca-cert /path-to/bundle.pem` |
-| `--ca-dir`    | Use to specify a directory with with PEM formatted certificates to be used as trust anchors when communicating with Venafi SSH Protect. If not specified, the system CA certificates are used.<br/>Example: `--ca-dir /path-to/my-ca/` |
+| `--ca-dir`    | Use to specify a directory with PEM formatted certificates to be used as trust anchors when communicating with Venafi SSH Protect. If not specified, the system CA certificates are used.<br/>Example: `--ca-dir /path-to/my-ca/` |
 
 # Environment Variables
 
-As an alternative to passing parameters you can use environment variables. You have to use prefix `VSSH_` and the name of the parameter that you want to specify. Examples `VSSH_PROFILE`, `VSSH_URL`, `VSSH_TEMPLATE`, etc.
+As an alternative to passing parameters, you can use environment variables. You have to use prefix `VSSH_` and the name of the parameter that you want to specify. Examples `VSSH_PROFILE`, `VSSH_URL`, `VSSH_TEMPLATE`, etc.
 
 # Command reference
 

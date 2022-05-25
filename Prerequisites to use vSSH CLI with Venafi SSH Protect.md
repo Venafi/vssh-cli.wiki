@@ -14,7 +14,7 @@ Got questions or want to discuss something with our team? **[Join us on Slack](h
 2. Properly configured SSH certificate issuance template in Venafi SSH Protect:
     - Issuance restrictions applied to the template compliant with the organizational policies
     - Permissions (View & Create) to the template set to allow only desired users and groups to use it
-    - When you want to use vSSH CLI to get credentials for interactive SSH access (i.e.Login operation) you need to configure the template with the following:
+    - When you want to use vSSH CLI to get credentials for interactive SSH access (i.e., `vssh login` operation) you need to configure the template with the following:
         - The default values of all certificate fields are set to be automatically populated by Venafi SSH Protect
         - Allow API clients to receive issued certificates in response to their enrollment requests
 

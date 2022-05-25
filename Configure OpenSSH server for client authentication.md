@@ -10,12 +10,12 @@ Got questions or want to discuss something with our team? **[Join us on Slack](h
 
 ## Configure OpenSSH server on your hosts to allow client authentication
 
-This document describes how to configure OpenSSH server to allow client authentication using SSH client certificates by trusting the SSH certificate authority(CA). vSSH CLI will request SSH certificates from Venafi SSH Protect.  
+This document describes how to configure OpenSSH server to allow client authentication using SSH client certificates by trusting the SSH certificate authority (CA). vSSH CLI will request SSH certificates from Venafi SSH Protect.  
 
 ### Prerequisites
 To perform the tasks described in this document, you'll need:
 - Access to Venafi SSH Protect version 21.4 or further.
-- vSSH CLI utility. You can downloaded it from [here](../../../releases/latest)
+- vSSH CLI utility. You can download it from [here](../../../releases/latest)
 - Completed the [prerequisites to use vSSH CLI with Venafi SSH Protect](Prerequisites-to-use-vSSH-CLI-with-Venafi-SSH-Protect) document.
 
 
@@ -53,7 +53,7 @@ user@linux:~$ echo $?
 user@linux:~$ sudo systemctl restart sshd
 ```
 ### Test the configuration
-You can test the configuration by connecting to the Linux host from another host(e.g., your workstation).
+You can test the configuration by connecting to the Linux host from another host (e.g., your workstation).
 
 1. Enroll an SSH certificate for interactive logins using `vssh login` command.
 ```bash

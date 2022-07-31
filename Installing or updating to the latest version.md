@@ -13,7 +13,7 @@ Got questions or want to discuss something with our team? **[Join us on Slack](h
 This topic describes how to install or update the latest release of the vSSH CLI on supported operating systems. For information on the latest releases of vSSH CLI, see the [vSSH CLI releases](../releases/latest).
 
 ## Quick installation
-To quickly install vSSH CLI on Linux or macOS, run the following script. The script requires sudo and it will install vSSH CLI to /usr/local/bin/ directory. 
+To quickly install vSSH CLI on Linux or macOS, run the following script. The script requires sudo and it will install vSSH CLI to `/usr/local/bin/` directory. 
 
 Linux and macOS
 ```bash

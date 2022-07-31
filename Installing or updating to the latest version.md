@@ -12,7 +12,19 @@ Got questions or want to discuss something with our team? **[Join us on Slack](h
 
 This topic describes how to install or update the latest release of the vSSH CLI on supported operating systems. For information on the latest releases of vSSH CLI, see the [vSSH CLI releases](../releases/latest).
 
-## Install the vSSH CLI
+## Quick installation
+To quickly install vSSH CLI on Linux or macOS, run the following script. The script requires sudo and it will install vSSH CLI to /usr/local/bin/ directory. 
+
+Linux and macOS
+```bash
+curl -s https://raw.githubusercontent.com/Venafi/vssh-cli/main/.github/install.sh | sh
+```
+
+For Windows, you have to download one of the following archives and extract it yourself.
+- [Windows x64 (zip)](../releases/latest/download/vssh_windows_amd64.zip)
+- [Windows x86 (zip)](../releases/latest/download/vssh_windows_386.zip)
+
+## Step-by-step manual installation
 <details>
     <summary>Installation on Linux</summary>
     

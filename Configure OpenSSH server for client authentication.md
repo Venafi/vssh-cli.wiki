@@ -36,6 +36,10 @@ user@linux:~$ vssh service ca retrieve
 ? Enter file name: /etc/ssh/trusted_user_ca_keys
   Saving CA public keys to /etc/ssh/trusted_user_ca_key
 ```
+> **Note:**
+> To automate the process of retrieving the CA public key, you can use `vssh` in noninteractive mode. Just pass all the necessary information using flags. 
+</br>Example: `vssh service ca retrieve --no-prompt --template "Users - Web Admins" --use-to-configure openssh_server --out-file trusted_user_ca_keys.pub`
+
 4. Open `/etc/ssh/sshd_config` and add the following lines to the end of the file. 
 ```
 TrustedUserCAKeys /etc/ssh/trusted_user_ca_keys

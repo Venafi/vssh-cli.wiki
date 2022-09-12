@@ -8,6 +8,11 @@ _To report a problem or share an idea, use **[Issues](../issues)**; and if you h
 Got questions or want to discuss something with our team? **[Join us on Slack](https://join.slack.com/t/venafi-integrations/shared_invite/zt-i8fwc379-kDJlmzU8OiIQOJFSwiA~dg)**!_
 <!-- HEADER END-->
 
+
+## vSSH CLI Commands
+
+vSSH CLI uses a number of different commands (also referred to as "subcommands") to request specific actions such as enrolling, retrieving, or renewing SSH certificates. The most important and commonly-used commands will be discussed throughout this document.
+
 ## Global command line options
 In the vSSH CLI you can use the following command line options to override the default configuration settings, any corresponding profile setting, or environment variable setting for that single command.
 

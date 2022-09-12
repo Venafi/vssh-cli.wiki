@@ -10,7 +10,7 @@ Got questions or want to discuss something with our team? **[Join us on Slack](h
 
 # Understanding return codes from the vSSH CLI
 
-The return code is code sent after running a vSSH CLI command which describes the status of the command. You can use the `echo` command to display the code sent from the last vSSH CLI command and use these codes to determine if a command was successful or if it failed, and why a command may have an error. In addition to the return codes, you can view more details about a failure by running your commands when environment variable `VSSH_DEBUG` is set to `1`. This will produce a detailed report of the steps the vSSH CLI uses to process the command, and what the result of each step was.
+The return code is code sent after running a vSSH CLI command which describes the status of the command. You can use the `echo` command to display the code sent from the last vSSH CLI command and use these codes to determine if a command was successful or if it failed, and why a command may have an error. In addition to the return codes, you can view more details about a failure by running your commands when passing `--debug` flag. This will produce a detailed report of the steps the vSSH CLI uses to process the command, and what the result of each step was.
 
 To determine the return code of an vSSH CLI command, run one of the following commands immediately after running the CLI command.
 

@@ -10,5 +10,5 @@ Got questions or want to discuss something with our team? **[Join us on Slack](h
 
 # Enrolling SSH certificates for interactive logins to remote hosts
 ```bash
-vssh login --user alice --url https://tpp.venafi.example.com
+vssh login alice --url https://tpp.venafi.example.com
 ```

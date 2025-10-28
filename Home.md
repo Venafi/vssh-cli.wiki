@@ -1,5 +1,6 @@
 <!-- HEADER BEGIN-->
-<img src="https://www.cyberark.com/wp-content/uploads/2024/10/cyberark-logo-tagline.svg#gh-dark-mode-only" width="200px">
+<img src="https://raw.githubusercontent.com/Venafi/vssh-cli/master/.github/images/cyberark-logo-dark-bg.png#gh-dark-mode-only" width="200px">
+<img src="https://raw.githubusercontent.com/Venafi/vssh-cli/master/.github/images/cyberark-logo-light-bg.svg#gh-light-mode-only" width="200px">
 
 [![Apache 2.0 License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 ![Community Supported](https://img.shields.io/badge/Support%20Level-Community-brightgreen)
@@ -13,7 +14,7 @@ vSSH CLI is a command line utility designed to simplify generation and enrollmen
 
 ## Compatibility
 vSSH CLI releases are tested using the latest version of [CyberArk SSH Manager for Machines](https://www.cyberark.com/products/ssh-manager-for-machines/).  General functionality of the
-[latest vSSH CLI release](../releases/latest) should be compatible with Venafi SSH Protect 21.4 or higher.
+[latest vSSH CLI release](../releases/latest) should be compatible with SSH Manager for Machines 21.4 or higher.
 
 ## Links
 Use these to quickly jump to a relevant section:

@@ -4,8 +4,7 @@
 **SSH Manager · vSSH CLI**
 
 [![Apache 2.0 License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-![Community Supported](https://img.shields.io/badge/Support%20Level-Community-brightgreen)
-![Compatible with TPP 21.4+](https://img.shields.io/badge/Compatibility-TPP%2021.4+-f9a90c)
+![Compatible with TPP 23.1+](https://img.shields.io/badge/Compatibility-TPP%2023.1+-f9a90c)
 <!-- HEADER END -->
 
 # vSSH CLI
@@ -32,7 +31,7 @@ The tool replaces long-lived SSH keys with certificates that expire on their own
 
 ## Compatibility
 
-vSSH CLI is tested against the latest release of Palo Alto Networks SSH Manager. General functionality works with SSH Manager (TPP) 21.4 or higher.
+vSSH CLI is tested against the latest release of Palo Alto Networks SSH Manager. General functionality works with SSH Manager (TPP) 23.1 or higher.
 
 ## Quick installation
 

@@ -2,8 +2,7 @@
 **Palo Alto Networks SSH Manager · vSSH CLI**
 
 [![Apache 2.0 License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-![Community Supported](https://img.shields.io/badge/Support%20Level-Community-brightgreen)
-![Compatible with TPP 21.4+](https://img.shields.io/badge/Compatibility-TPP%2021.4+-f9a90c)
+![Compatible with TPP 23.1+](https://img.shields.io/badge/Compatibility-TPP%2023.1+-f9a90c)
 <!-- HEADER END -->
 
 ## Configure OpenSSH server on your hosts to allow client authentication
@@ -14,7 +13,7 @@ This document describes how to configure OpenSSH server to allow client authenti
 
 ### Prerequisites
 To perform the tasks described in this document, you'll need:
-- Access to SSH Manager version 21.4 or later.
+- Access to SSH Manager version 23.1 or later.
 - vSSH CLI utility. You can download it from [here](../../../releases/latest)
 - Completed the [prerequisites to use vSSH CLI with SSH Manager](Prerequisites-to-use-vSSH-CLI-with-Venafi-SSH-Protect) document.
 

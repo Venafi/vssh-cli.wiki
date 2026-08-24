@@ -1,18 +1,16 @@
-<!-- HEADER BEGIN-->
-<img src="https://raw.githubusercontent.com/Venafi/vssh-cli/master/.github/images/Venafi_LOGO_OrangeWhite_rgb_f.svg#gh-dark-mode-only" width="200px">
+<!-- HEADER BEGIN -->
+**Palo Alto Networks SSH Manager · vSSH CLI**
 
 [![Apache 2.0 License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 ![Community Supported](https://img.shields.io/badge/Support%20Level-Community-brightgreen)
-![Compatible with TPP 21.4+](https://img.shields.io/badge/Compatibility-TPP%2021.4+-f9a90c)  
-_To report a problem or share an idea, use **[Issues](../issues)**; and if you have a suggestion for fixing the issue, please include those details, too.
-Got questions or want to discuss something with our team? **[Join us on Slack](https://join.slack.com/t/venafi-integrations/shared_invite/zt-i8fwc379-kDJlmzU8OiIQOJFSwiA~dg)**!_
-<!-- HEADER END-->
+![Compatible with TPP 21.4+](https://img.shields.io/badge/Compatibility-TPP%2021.4+-f9a90c)
+<!-- HEADER END -->
 
 # Working with configuration profiles
 A configuration profile is a collection of settings and credentials that you can apply to a vSSH CLI command. When you specify a profile to run a command, the settings and credentials are used to run that command. Multiple profiles can be created.
 You can specify one default profile that is used when no profile is explicitly referenced. Other profiles have names that you can specify as a parameter (`--profile` or just `-p`) on the command line for individual commands. Alternatively, you can specify a profile in the `VSSH_PROFILE` environment variable which overrides the default profile for commands that run in that session.
 
-All configuration profiles are stored in the `~/.vssh/profiles` (Linux & macOS) or `%USERPROFILE%\.vssh\profiles` (Windows) directory.
+All configuration profiles are stored in the `~/.vssh/profiles` (Linux and macOS) or `%USERPROFILE%\.vssh\profiles` (Windows) directory. There is one file per profile, named after the profile with no extension, and the directory is created with `0700` permissions. Stored access tokens are kept separately under `~/.vssh/credentials/`. Because these files can hold credentials, keep the permissions restrictive and do not commit them to source control.
 
 ## Quick configuration
 For general use, the `vssh profile configure` is the fastest way to set up your vSSH CLI installation. When you enter this command, the vSSH CLI prompts you for four pieces of information:
@@ -94,6 +92,25 @@ Available profiles:
     default
     my_profile
 ```
+
+## Showing a profile
+
+To see the settings stored in a profile, use `vssh profile show`. Without `--profile`, it shows the default profile.
+
+```bash
+vssh profile show
+vssh profile show --profile my_profile
+```
+
+## Setting values without prompts
+
+`vssh profile configure` is interactive. To set one or more values without prompts, for example in a setup script, use `vssh profile set` with `key=value` pairs. Without `--profile`, it edits the default profile.
+
+```bash
+vssh profile set --profile env_dev url=https://tpp.example.com user=alice
+```
+
+To store an access token in a profile, use [`vssh service token obtain --store-to-profile`](Command-service), which fetches and saves a token in one step. See [Authentication methods](Authentication-methods).
 
 ## Deleting a configuration profile
 To delete a configuration profile, use the `vssh profile delete` command.

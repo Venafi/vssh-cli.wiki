@@ -1,26 +1,26 @@
-<!-- HEADER BEGIN-->
-<img src="https://raw.githubusercontent.com/Venafi/vssh-cli/master/.github/images/Venafi_LOGO_OrangeWhite_rgb_f.svg#gh-dark-mode-only" width="200px">
+<!-- HEADER BEGIN -->
+**Palo Alto Networks SSH Manager · vSSH CLI**
 
 [![Apache 2.0 License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 ![Community Supported](https://img.shields.io/badge/Support%20Level-Community-brightgreen)
-![Compatible with TPP 21.4+](https://img.shields.io/badge/Compatibility-TPP%2021.4+-f9a90c)  
-_To report a problem or share an idea, use **[Issues](../issues)**; and if you have a suggestion for fixing the issue, please include those details, too.
-Got questions or want to discuss something with our team? **[Join us on Slack](https://join.slack.com/t/venafi-integrations/shared_invite/zt-i8fwc379-kDJlmzU8OiIQOJFSwiA~dg)**!_
-<!-- HEADER END-->
+![Compatible with TPP 21.4+](https://img.shields.io/badge/Compatibility-TPP%2021.4+-f9a90c)
+<!-- HEADER END -->
 
 ## Configure OpenSSH server on your hosts to allow client authentication
 
-This document describes how to configure OpenSSH server to allow client authentication using SSH client certificates by trusting the SSH certificate authority (CA). vSSH CLI will request SSH certificates from Venafi SSH Protect.  
+This document describes how to configure OpenSSH server to allow client authentication using SSH client certificates by trusting the SSH certificate authority (CA). vSSH CLI requests SSH certificates from Palo Alto Networks SSH Manager.
+
+> **Note:** On Linux you can do the whole configuration in one command with [`vssh openssh server configure`](Command-openssh). The manual steps below apply to any platform and show what that command automates. For the broader picture, see [SSH server administration](Guide-SSH-server-administration).
 
 ### Prerequisites
 To perform the tasks described in this document, you'll need:
-- Access to Venafi SSH Protect version 21.4 or further.
+- Access to SSH Manager version 21.4 or later.
 - vSSH CLI utility. You can download it from [here](../../../releases/latest)
-- Completed the [prerequisites to use vSSH CLI with Venafi SSH Protect](Prerequisites-to-use-vSSH-CLI-with-Venafi-SSH-Protect) document.
+- Completed the [prerequisites to use vSSH CLI with SSH Manager](Prerequisites-to-use-vSSH-CLI-with-Venafi-SSH-Protect) document.
 
 
 ### OpenSSH server configuration
-We are going to configure a Linux host to trust the SSH CA of Venafi SSH Protect.
+We are going to configure a Linux host to trust the SSH CA of SSH Manager.
 
 1. Open terminal and connect to the Linux host that you want to configure.
 2. Make sure that you have the vSSH CLI installed. If you don't have it, you can follow [the instructions](Installing-or-updating-to-the-latest-version) to install it.

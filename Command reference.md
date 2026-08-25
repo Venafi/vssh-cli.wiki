@@ -55,17 +55,6 @@ When the same setting is supplied more than one way, vSSH uses this order, highe
 3. A value stored in the active configuration profile.
 4. The built-in default.
 
-### Advanced flags
-
-These flags exist for development and testing. Do not use them in normal operation.
-
-| Option | Description |
-| --- | --- |
-| `--debug` | Verbose logging of every step. Hidden. |
-| `--insecure` | Skip TLS verification when connecting to SSH Manager. Hidden. Development and testing only. |
-| `--pass` | Password on the command line. Hidden and insecure. Prefer a prompt, a token, or a JWT. |
-| `--jwt` | JWT value on the command line. Hidden and insecure. Prefer `--jwt-file` or `VSSH_JWT`. |
-
 ## Environment variables
 
 You can supply any flag through an environment variable. Use the prefix `VSSH_`, then the flag name in upper case with dashes replaced by underscores. For example, `--url` becomes `VSSH_URL` and `--log-format` becomes `VSSH_LOG_FORMAT`.
@@ -78,7 +67,7 @@ Commonly used variables:
 | `VSSH_URL` | `--url` | Service URL. |
 | `VSSH_TOKEN` | `--token` | Access token. |
 | `VSSH_TEMPLATE` | `--template` | Issuance template name. |
-| `VSSH_JWT` | `--jwt` | JWT to exchange for an access token. The preferred way to pass a CI/CD token. |
+| `VSSH_JWT` | `--auth jwt` | JWT to exchange for an access token. The preferred way to pass a CI/CD token. |
 
 Diagnostic variables:
 

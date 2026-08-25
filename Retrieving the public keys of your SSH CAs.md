@@ -40,7 +40,7 @@ TrustedUserCAKeys /etc/ssh/trusted_user_ca_keys
 sudo sshd -t && sudo systemctl reload sshd
 ```
 
-On Linux, `vssh openssh server configure` does these steps for you. See [SSH server administration](Guide-SSH-server-administration).
+For the full server-side setup, including principal mapping, see [SSH server administration](Guide-SSH-server-administration).
 
 ## Produce a client known_hosts entry
 

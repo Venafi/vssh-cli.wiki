@@ -7,7 +7,7 @@
 
 # vssh openssh
 
-Inspect and configure the local OpenSSH server and check the OpenSSH agent. These commands act on the machine you run them on, not on SSH Manager.
+Inspect the local OpenSSH server trust and check the OpenSSH agent. These commands act on the machine you run them on, not on SSH Manager.
 
 Aliases: `o`
 
@@ -20,7 +20,6 @@ Persistent flag:
 Subcommands:
 
 - [`server show`](#vssh-openssh-server-show)
-- [`server configure`](#vssh-openssh-server-configure)
 - [`agent status`](#vssh-openssh-agent-status)
 
 ---
@@ -37,39 +36,7 @@ vssh openssh server show
 
 Use this to confirm a host trusts the right CA before and after you change it.
 
----
-
-## vssh openssh server configure
-
-Configure the OpenSSH server to trust certificates issued by SSH Manager. It retrieves the CA public keys for the given templates, writes them to a `TrustedUserCAKeys` file, points `sshd_config` at that file, validates the change, and optionally restarts sshd.
-
-Aliases: `c`, `conf`
-
-> **Note:** This command must run as root and is not supported on Windows. It is an advanced command and is hidden from the top-level help.
-
-```
-vssh openssh server configure [flags]
-```
-
-| Flag | Default | Description |
-| --- | --- | --- |
-| `--template` | `*` | Template names whose CA keys to trust. Repeatable and comma-separated. |
-| `--ca-keys-file` | `trusted_user_ca_keys` | Name of the file that stores the retrieved CA keys. A relative name is placed in the default sshd directory. |
-| `-c`, `--ca-keys-configure-mode` | `append` | `append` adds the new CA keys to the existing ones. `overwrite` is not currently supported. |
-| `--restart-sshd` | `ask` | Whether to restart the SSH daemon after a successful change: `ask`, `yes`, or `no`. |
-
-Before it writes anything, the command shows the resulting list of CA keys and asks for confirmation (unless `--no-prompt` is set). It writes to a temporary file and test-applies the config first, so a bad change does not break sshd.
-
-### Example
-
-```bash
-sudo vssh openssh server configure \
-  --url https://tpp.example.com \
-  --template "Users - Web Admins" \
-  --restart-sshd ask
-```
-
-If you cannot run this command (for example on Windows, or without root), retrieve the CA key with [`service ca retrieve`](Command-service) and edit `sshd_config` by hand. See [Configure OpenSSH server for client authentication](Configure-OpenSSH-server-for-client-authentication).
+To make a host trust a CA, retrieve the CA key with [`service ca retrieve`](Command-service) and add it to `sshd_config`. The steps are in [Configure OpenSSH server for client authentication](Configure-OpenSSH-server-for-client-authentication) and [SSH server administration](Guide-SSH-server-administration).
 
 ---
 

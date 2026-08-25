@@ -23,13 +23,23 @@ Note the template name and the service URL, for example `https://tpp.example.com
 
 ## Step 1: server admins trust the CA
 
-On each host, trust the CA that signs user certificates. On Linux:
+On each host, trust the CA that signs user certificates. Retrieve the CA key and point `sshd_config` at it:
 
 ```bash
-sudo vssh openssh server configure \
-  --url https://tpp.example.com \
-  --template "Users - Web Admins" \
-  --restart-sshd ask
+vssh service ca retrieve \
+  --use-to-configure openssh_server \
+  --out-file /etc/ssh/trusted_user_ca_keys \
+  --template "Users - Web Admins"
+```
+
+Add the trust line to `sshd_config`, then validate and reload:
+
+```
+TrustedUserCAKeys /etc/ssh/trusted_user_ca_keys
+```
+
+```bash
+sudo sshd -t && sudo systemctl reload sshd
 ```
 
 Confirm the result:
@@ -38,7 +48,7 @@ Confirm the result:
 sudo vssh openssh server show
 ```
 
-For the manual path, per-host principal mapping, and non-Linux hosts, see [SSH server administration](Guide-SSH-server-administration).
+For per-host principal mapping and host-key trust, see [SSH server administration](Guide-SSH-server-administration).
 
 ## Step 2: the engineer installs and configures a profile
 

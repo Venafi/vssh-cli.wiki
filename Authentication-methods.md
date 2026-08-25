@@ -61,7 +61,6 @@ vSSH reads the JWT from, in order:
 
 1. `VSSH_JWT` environment variable (preferred).
 2. `--jwt-file` (a file containing the JWT).
-3. `--jwt` (the value on the command line, hidden and insecure).
 
 ```bash
 # GitLab CI exposes a job token as CI_JOB_JWT

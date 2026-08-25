@@ -30,22 +30,7 @@ sudo vssh openssh server show
 
 It prints the config file and owner, the `TrustedUserCAKeys` file and the fingerprints of the CA keys in it, the `AuthorizedPrincipals` settings, and host keys and certificates. Run it before and after any change to confirm the result. See [openssh](Command-openssh).
 
-## Trust the CA automatically
-
-On Linux, the fastest path is to let vSSH write the trust file and update `sshd_config` for you.
-
-```bash
-sudo vssh openssh server configure \
-  --url https://tpp.example.com \
-  --template "Users - Web Admins" \
-  --restart-sshd ask
-```
-
-This retrieves the CA public keys for the named templates, writes them to a `trusted_user_ca_keys` file, points `sshd_config` at it, test-applies the config, and offers to restart sshd. It writes to a temporary file and validates before applying, so a bad change does not take sshd down.
-
-> **Note:** `openssh server configure` must run as root and is not available on Windows. Use the manual path below on Windows or anywhere you cannot run it.
-
-## Trust the CA manually
+## Trust the CA
 
 Retrieve the CA key and place it yourself. This works on any platform.
 
@@ -103,7 +88,7 @@ This writes a line beginning with `@cert-authority *`. Distribute it to clients 
 ## A rollout checklist
 
 - Inspect the host first with `vssh openssh server show`.
-- Configure trust with `openssh server configure` on Linux, or `service ca retrieve` plus a manual `sshd_config` edit elsewhere.
+- Configure trust with `service ca retrieve` and a `sshd_config` edit.
 - Validate with `sshd -t` before every reload.
 - Restrict logins with `AuthorizedPrincipals` rather than trusting every principal.
 - Distribute an `@cert-authority` entry so clients trust host certificates.

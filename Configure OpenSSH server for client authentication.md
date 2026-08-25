@@ -9,7 +9,7 @@
 
 This document describes how to configure OpenSSH server to allow client authentication using SSH client certificates by trusting the SSH certificate authority (CA). vSSH CLI requests SSH certificates from Palo Alto Networks SSH Manager.
 
-> **Note:** On Linux you can do the whole configuration in one command with [`vssh openssh server configure`](Command-openssh). The manual steps below apply to any platform and show what that command automates. For the broader picture, see [SSH server administration](Guide-SSH-server-administration).
+> **Note:** For the broader picture, including principal mapping and host-key trust, see [SSH server administration](Guide-SSH-server-administration).
 
 ### Prerequisites
 To perform the tasks described in this document, you'll need:

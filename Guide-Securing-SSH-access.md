@@ -57,6 +57,18 @@ vssh certificate enroll contractor \
   --validity 4h
 ```
 
+### Policy enforcement is server-side
+
+The client flags above are conveniences, not the source of truth. Most — if not all — of these certificate attributes can be enforced by SSH Manager through the issuing template, so the client does not have to supply them. When a template defines a policy for an attribute, that policy is authoritative: the server applies it regardless of what the client sends, and any client-supplied value that conflicts is overridden or rejected at issuance. A value the client provides is only honored when the template leaves that attribute open.
+
+The practical consequences for a security team:
+
+- You do not have to trust clients to request the right restrictions. Encode principals, source addresses, forced commands, extensions, and validity bounds in the template, and every certificate issued from it carries them whether or not the client asked.
+- A client that omits a flag still gets the policy-enforced value. A client that passes a stronger-than-policy value may keep it; a client that passes a weaker or disallowed value gets the policy value instead, or the request fails.
+- This is why the template is the control plane. As noted in [The trust boundary](#the-trust-boundary), the host honors whatever the CA signed, and what the CA signs is governed by the template — not by the client's command line.
+
+Set client flags for the workflows that need per-request variation within policy, and rely on the template for the guarantees that must always hold.
+
 ## Key strength
 
 For locally generated keys, choose a modern algorithm.

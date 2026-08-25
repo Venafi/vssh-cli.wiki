@@ -35,16 +35,21 @@ vSSH CLI is tested against the latest release of Palo Alto Networks SSH Manager.
 
 ## Quick installation
 
-Linux and macOS:
+Linux (x64) — download, unzip, and move onto your `PATH` (may require sudo):
 
 ```bash
-curl -s https://raw.githubusercontent.com/Venafi/vssh-cli/main/.github/install.sh | sh
+curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_linux_amd64.zip" -o vssh.zip && unzip -o vssh.zip && sudo install -m 0755 vssh /usr/local/bin/vssh
 ```
 
-The script needs sudo and installs vSSH to `/usr/local/bin/`. For Windows, download and extract an archive:
+macOS (Apple silicon):
+
+```bash
+curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_darwin_arm64.zip" -o vssh.zip && unzip -o vssh.zip && sudo install -m 0755 vssh /usr/local/bin/vssh
+```
+
+For Windows, download and extract the archive:
 
 - [Windows x64 (zip)](../releases/latest/download/vssh_windows_amd64.zip)
-- [Windows x86 (zip)](../releases/latest/download/vssh_windows_386.zip)
 
 Full instructions are in [Installing or updating to the latest version](Installing-or-updating-to-the-latest-version).
 

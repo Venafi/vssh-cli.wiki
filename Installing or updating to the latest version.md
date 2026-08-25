@@ -10,16 +10,25 @@
 This topic describes how to install or update the latest release of the vSSH CLI on supported operating systems. For information on the latest releases of vSSH CLI, see the [vSSH CLI releases](../releases/latest).
 
 ## Quick installation
-To quickly install vSSH CLI on Linux or macOS, run the following script. The script requires sudo and it will install vSSH CLI to `/usr/local/bin/` directory. 
+To quickly install vSSH CLI on Linux or macOS, download the archive for your platform, unzip it, and move the `vssh` binary onto your `PATH`. The examples below install to `/usr/local/bin/` and may require `sudo`.
 
-Linux and macOS
+Linux (x64)
 ```bash
-curl -s https://raw.githubusercontent.com/Venafi/vssh-cli/main/.github/install.sh | sh
+curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_linux_amd64.zip" -o vssh.zip && unzip -o vssh.zip && sudo install -m 0755 vssh /usr/local/bin/vssh
 ```
 
-For Windows, you have to download one of the following archives and extract it yourself.
+macOS (Apple silicon)
+```bash
+curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_darwin_arm64.zip" -o vssh.zip && unzip -o vssh.zip && sudo install -m 0755 vssh /usr/local/bin/vssh
+```
+
+macOS (Intel)
+```bash
+curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_darwin_amd64.zip" -o vssh.zip && unzip -o vssh.zip && sudo install -m 0755 vssh /usr/local/bin/vssh
+```
+
+For Windows, download the following archive and extract it yourself.
 - [Windows x64 (zip)](../releases/latest/download/vssh_windows_amd64.zip)
-- [Windows x86 (zip)](../releases/latest/download/vssh_windows_386.zip)
 
 ## Step-by-step manual installation
 <details>

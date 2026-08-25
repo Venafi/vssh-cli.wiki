@@ -55,8 +55,8 @@ enroll-ssh-cert:
     VSSH_JWT:
       aud: https://tpp.example.com
   script:
-    - apk add --no-cache curl bash
-    - curl -s https://raw.githubusercontent.com/Venafi/vssh-cli/main/.github/install.sh | sh
+    - apk add --no-cache curl bash unzip
+    - curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_linux_amd64.zip" -o vssh.zip && unzip -o vssh.zip && install -m 0755 vssh /usr/local/bin/vssh
     - >
       vssh certificate enroll svc-deploy
       --auth jwt
@@ -76,7 +76,10 @@ jobs:
       id-token: write   # allows requesting the OIDC token
     steps:
       - name: Install vSSH
-        run: curl -s https://raw.githubusercontent.com/Venafi/vssh-cli/main/.github/install.sh | sh
+        run: |
+          curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_linux_amd64.zip" -o vssh.zip
+          unzip -o vssh.zip
+          sudo install -m 0755 vssh /usr/local/bin/vssh
       - name: Enroll SSH certificate
         run: |
           VSSH_JWT="$(curl -s -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \

@@ -27,8 +27,17 @@ macOS (Intel)
 curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_darwin_amd64.zip" -o vssh.zip && unzip -o vssh.zip && sudo install -m 0755 vssh /usr/local/bin/vssh
 ```
 
-For Windows, download the following archive and extract it yourself.
-- [Windows x64 (zip)](../releases/latest/download/vssh_windows_amd64.zip)
+Windows (x64) — run in PowerShell. The example installs to `%USERPROFILE%\bin`; add that folder to your `PATH` as described in [Adding vSSH CLI to your OS path](Adding-the-vSSH-CLI-to-your-path).
+```PowerShell
+[Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+$ProgressPreference = 'SilentlyContinue'
+New-Item -ItemType Directory -Force "$env:USERPROFILE\bin" | Out-Null
+Invoke-WebRequest "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_windows_amd64.zip" -OutFile "$env:TEMP\vssh.zip" -UseBasicParsing
+Expand-Archive "$env:TEMP\vssh.zip" -DestinationPath "$env:USERPROFILE\bin" -Force
+Remove-Item "$env:TEMP\vssh.zip"
+```
+
+You can also download the [Windows x64 (zip)](../releases/latest/download/vssh_windows_amd64.zip) archive and extract it yourself.
 
 ## Step-by-step manual installation
 <details>
@@ -105,7 +114,12 @@ $ ./vssh version
 ### Install the vSSH CLI
 Follow these steps to install the vSSH CLI on Windows.
 
-1. Go to [vSSH CLI releases](../releases/latest) to download the vSSH CLI utility for your version of Windows.
+1. Download the vSSH CLI archive in one of the following ways:
+- Use the `Invoke-WebRequest` command: The `-OutFile` option specifies the file name that the downloaded package is written to. The following example command writes the downloaded file to the current directory with the local name `vssh.zip`.
+```PowerShell
+PS C:\> Invoke-WebRequest "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_windows_amd64.zip" -OutFile vssh.zip -UseBasicParsing
+```
+- Downloading from the URL: To download the vSSH CLI archive with your browser, go to [vSSH CLI releases](../releases/latest).
 2. Unzip the archive. The following PowerShell command unzips the package and creates a file named `vssh` under the current directory.
 ```PowerShell
 PS C:\> Expand-Archive vssh.zip -DestinationPath .

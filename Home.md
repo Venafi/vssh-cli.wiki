@@ -47,9 +47,18 @@ macOS (Apple silicon):
 curl -L "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_darwin_arm64.zip" -o vssh.zip && unzip -o vssh.zip && sudo install -m 0755 vssh /usr/local/bin/vssh
 ```
 
-For Windows, download and extract the archive:
+Windows (x64) — run in PowerShell, then add `%USERPROFILE%\bin` to your `PATH` (see [Adding the vSSH CLI to your path](Adding-the-vSSH-CLI-to-your-path)):
 
-- [Windows x64 (zip)](../releases/latest/download/vssh_windows_amd64.zip)
+```PowerShell
+[Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+$ProgressPreference = 'SilentlyContinue'
+New-Item -ItemType Directory -Force "$env:USERPROFILE\bin" | Out-Null
+Invoke-WebRequest "https://github.com/Venafi/vssh-cli/releases/latest/download/vssh_windows_amd64.zip" -OutFile "$env:TEMP\vssh.zip" -UseBasicParsing
+Expand-Archive "$env:TEMP\vssh.zip" -DestinationPath "$env:USERPROFILE\bin" -Force
+Remove-Item "$env:TEMP\vssh.zip"
+```
+
+Or download the [Windows x64 (zip)](../releases/latest/download/vssh_windows_amd64.zip) archive and extract it yourself.
 
 Full instructions are in [Installing or updating to the latest version](Installing-or-updating-to-the-latest-version).
 
